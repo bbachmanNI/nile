@@ -20,10 +20,11 @@ local_conf_header:
     OLDEST_KERNEL = "5.10"
 
   xilinx-2026.2: |
-    XILINX_RELEASE_VERSION = "v2026.2"
-    PREFERRED_VERSION_trusted-firmware-a:ni-titanium = "2.14.0-xilinx-v2026.2"
     # Keep selecting the existing ni-titanium-xlnx-2025.1.conf machine file.
     XILINX_XSCT_VERSION = "2025.1"
+
+  fsbl-pmu-multiconfigs: |
+    BBMULTICONFIG:append = " ni-titanium-fsbl ni-titanium-pmu"
 
 machine: ni-titanium-rev5-mender
 
