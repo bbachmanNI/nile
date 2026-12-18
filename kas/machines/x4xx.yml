@@ -21,7 +21,9 @@ local_conf_header:
 
   force-xilinx-2025.1: |
     XILINX_RELEASE_VERSION = "v2025.1"
-    XILINX_XSCT_VERSION = "2025.1"
+
+  fsbl-pmu-multiconfig: |
+    BBMULTICONFIG += "ni-titanium-ec ni-titanium ni-titanium-fsbl ni-titanium-pmu"
 
 machine: ni-titanium-rev5-mender
 
@@ -77,6 +79,8 @@ repos:
 
   meta-xilinx-tools:
     commit: "982572c8efe0070b198ed162c0a3f268b4a15d4a"  # tag: xlnx-rel-v2025.1
+    layers:
+      .: disabled
 
   meta-amd-adaptive-socs:
     layers:
