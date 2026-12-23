@@ -1,0 +1,17 @@
+header:
+  version: 19
+  includes:
+    - kas/includes/base-config.yml
+    - kas/machines/e320.yml
+
+target:
+  - mc:ni-neon-ec:chromium-ec
+  - mc:ni-neon:gnuradio-image
+
+artifacts:
+  "gnuradio-image-ni-neon-rev2-mender.manifest":      "tmp/deploy/images/ni-neon-rev2-mender/gnuradio-image-ni-neon-rev2-mender.manifest"
+  "gnuradio-image-ni-neon-rev2-mender.mender":        "tmp/deploy/images/ni-neon-rev2-mender/gnuradio-image-ni-neon-rev2-mender.mender"
+  "gnuradio-image-ni-neon-rev2-mender.sdimg.bz2":     "tmp/deploy/images/ni-neon-rev2-mender/gnuradio-image-ni-neon-rev2-mender.sdimg.bz2"
+  "gnuradio-image-ni-neon-rev2-mender.spdx.json":     "tmp/deploy/images/ni-neon-rev2-mender/gnuradio-image-ni-neon-rev2-mender.spdx.json"
+  "manufacturing-image-ni-neon-rev2-mender.cpio.gz":  "tmp/deploy/images/ni-neon-rev2-mender/manufacturing-image-ni-neon-rev2-mender.cpio.gz"
+  "manufacturing-image-ni-neon-rev2-mender.manifest": "tmp/deploy/images/ni-neon-rev2-mender/manufacturing-image-ni-neon-rev2-mender.manifest"
