@@ -7,7 +7,7 @@ overrides:
     meta-arm:
       commit: 673e8d7c5dcd14de58092eb73e6ecc5eee5c1735
     meta-ettus:
-      commit: a79fb3d346fd0dc27074c9655d46608c79f767fd
+      commit: 619ac1171b0c65096bd6344cd5edb7bc47f19351
     meta-mender:
       commit: 1b0a813e630a335acff12daff0da2e0aa59b191b
     meta-openembedded:
